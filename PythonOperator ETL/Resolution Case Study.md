@@ -380,7 +380,7 @@ Ensure the file is saved as `ETL_toll_data.py` and save on your EDI.
 
 ## ***Submit the DAG***  
 
-### ***Note: All the commands are written for the CLI. For the Airflow version, follow the same procedure explained in [Bash Operator Resolution Case Study](https://github.com/MatteoMel1985/ETL-and-Data-Pipelines-with-Shell-Airflow-and-Kafka-IBM_Data_Engineering/blob/main/Resolution%20Case%20Study.md)*** 
+### ***Note: All the commands are written for the CLI. For the Airflow version, follow the same procedure explained in [Bash Operator Resolution Case Study](../Resolution%20Case%20Study.md)*** 
 Set Airflow home, then copy the DAG into the DAGs folder.
 
 ```bash
