@@ -123,7 +123,7 @@ unzip_data = BashOperator(
 
 To complete the task, we can take a screenshot of this part of the code and save it as `unzip_data.jpg`.  
 
-![unzip_data.jpg](3unzip_data.jpg)  
+![unzip_data.jpg](./Tasks/3unzip_data.jpg)  
 
 Proceeding with the exercise, we are now requested to create a task named `extract_data_from_csv` to extract the fields `Rowid`, `Timestamp`, `Anonymized Vehicle number`, and `Vehicle type` from the `vehicle-data.csv` file and save them into a file named `csv_data.csv`.  
 
